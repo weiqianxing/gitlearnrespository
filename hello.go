@@ -7,5 +7,5 @@ func main() {
 	b := []byte(a)
 	fmt.Println(a)
 	fmt.Println(b)
-	fmt.Println("love this girl")
+	fmt.Println("love this girl & me")
 }

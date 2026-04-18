@@ -9,5 +9,6 @@ func main() {
 	fmt.Println(b)
 
 	fmt.Println("love this girl & me")
-	fmt.Println("girl always love me")
+	fmt.Println("girl always love my life hope live with me")
+
 }
